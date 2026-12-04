@@ -14,16 +14,16 @@ NC='\033[0m'
 
 while [[ "$#" -gt 0 ]]; do
     case $1 in
-        --no-stow)
-            CHECK_STOW=false
-            shift
-            ;;
-        --verbose)
-            VERBOSE=true
-            shift
-            ;;
-        --help|-h)
-            cat <<EOF
+    --no-stow)
+        CHECK_STOW=false
+        shift
+        ;;
+    --verbose)
+        VERBOSE=true
+        shift
+        ;;
+    --help | -h)
+        cat <<EOF
 Usage: $0 [--no-stow] [--verbose]
 
 Validate that this dotfiles repository is linked into \$HOME correctly.
@@ -33,12 +33,12 @@ Options:
     --verbose   Print every valid managed symlink
     --help      Show this help message
 EOF
-            exit 0
-            ;;
-        *)
-            echo -e "${YELLOW}오류: 알 수 없는 옵션입니다: $1${NC}"
-            exit 2
-            ;;
+        exit 0
+        ;;
+    *)
+        echo -e "${YELLOW}오류: 알 수 없는 옵션입니다: $1${NC}"
+        exit 2
+        ;;
     esac
 done
 
@@ -52,6 +52,7 @@ STOW_PACKAGES=(
     alacritty
     zed
     vscode
+    opencode
 )
 
 CONTAINER_PATHS=(
@@ -63,6 +64,7 @@ CONTAINER_PATHS=(
     "$HOME/.config/alacritty"
     "$HOME/.config/zed"
     "$HOME/.vscode"
+    "$HOME/.config/opencode"
 )
 
 AVAILABLE_PACKAGES=()
@@ -102,8 +104,8 @@ resolve_link() {
 
     target=$(readlink "$link")
     case $target in
-        /*) printf '%s\n' "$target" ;;
-        *) resolve_path "$(dirname "$link")/$target" ;;
+    /*) printf '%s\n' "$target" ;;
+    *) resolve_path "$(dirname "$link")/$target" ;;
     esac
 }
 

@@ -189,6 +189,7 @@ STOW_PACKAGES=(
     vscode
     git
     claude
+    opencode
 )
 
 AVAILABLE_PACKAGES=()
@@ -237,6 +238,7 @@ prepare_container_symlink "$HOME/.config/ghostty" ghostty
 prepare_container_symlink "$HOME/.config/alacritty" alacritty
 prepare_container_symlink "$HOME/.config/zed" zed
 prepare_container_symlink "$HOME/.vscode" vscode
+prepare_container_symlink "$HOME/.config/opencode" opencode
 
 for package in "${AVAILABLE_PACKAGES[@]}"; do
     while IFS= read -r file; do

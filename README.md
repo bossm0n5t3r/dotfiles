@@ -88,14 +88,14 @@ Each top-level package mirrors the path that should exist under `$HOME`.
 
 ```sh
 stow --dir=. --target="$HOME" --no-folding \
-    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude
+    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode
 ```
 
 To preview changes without creating links:
 
 ```sh
 stow --simulate --verbose --dir=. --target="$HOME" --no-folding \
-    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude
+    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode
 ```
 
 Zsh syntax highlighting uses colorblind-friendly styling.
@@ -136,6 +136,21 @@ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 
 The `claude` Stow package links only `claude/.claude/settings.json` to `~/.claude/settings.json`.
 Session history, caches, plugins, and synced skills under `~/.claude` are machine-local state and are not tracked.
+
+#### OpenCode
+
+The `opencode` Stow package links the OpenCode V2 global server and CLI settings:
+
+- `opencode/.config/opencode/opencode.jsonc` configures server and project-wide behavior.
+- `opencode/.config/opencode/cli.json` configures terminal interface preferences.
+- Runtime files such as `service.json`, sessions, authentication, and caches remain machine-local and are not tracked.
+
+Apply only the OpenCode package when needed:
+
+```sh
+./install.sh --package opencode --dry-run
+./install.sh --package opencode
+```
 
 #### Zed
 
@@ -240,7 +255,8 @@ The script validates `MODE`, `PRUNE_VOLUMES`, and `DRY_RUN` values and exits wit
 ├── alacritty/               # ~/.config/alacritty
 ├── zed/                     # ~/.config/zed
 ├── vscode/                  # ~/.vscode
-├── claude/                  # ~/.claude/settings.json (Claude Code)
+├── claude/                  # ~/.claude settings (Claude Code)
+├── opencode/                # ~/.config/opencode (OpenCode V2)
 ├── Brewfile                 # Homebrew dependencies
 ├── docker-compose.yaml      # Local DB/Cache setup
 ├── LICENSE                  # MIT License

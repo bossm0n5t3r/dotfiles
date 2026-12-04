@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": {
+    "name": "opencode",
+    "mode": "light"
+  },
+  "session": {
+    "thinking": "show",
+    "markdown": "rendered",
+    "permissions": "prompt"
+  },
+  "tabs": {
+    "scope": "cwd"
+  },
+  "attention": {
+    "notifications": true,
+    "sound": true
+  }
+}
