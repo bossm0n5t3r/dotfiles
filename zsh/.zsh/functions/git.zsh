@@ -1,8 +1,8 @@
 # Color definitions
-RED="\033[0;31m"
-GREEN="\033[0;32m"
-YELLOW="\033[1;33m"
-NC="\033[0m" # No Color
+RED=$'\033[0;31m'
+GREEN=$'\033[0;32m'
+YELLOW=$'\033[1;33m'
+NC=$'\033[0m' # No Color
 
 # Usage: move-commit [days_before=1] [time=23:00:00] [target=1]
 #   target: which commit to retime, counted from HEAD (1 = HEAD, 2 = HEAD~1, ...)
