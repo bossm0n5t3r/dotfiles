@@ -141,8 +141,11 @@ Session history, caches, plugins, and synced skills under `~/.claude` are machin
 
 The `opencode` Stow package links the OpenCode V2 global server and CLI settings:
 
+- `opencode/.config/opencode/AGENTS.md` defines global behavior and Git conventions.
 - `opencode/.config/opencode/opencode.jsonc` configures server and project-wide behavior.
 - `opencode/.config/opencode/cli.json` configures terminal interface preferences.
+- `opencode/.config/opencode/commands/commit.md` provides the global `/commit` command for staged changes.
+  - It only commits after explicit confirmation.
 - Runtime files such as `service.json`, sessions, authentication, and caches remain machine-local and are not tracked.
 
 Apply only the OpenCode package when needed:
