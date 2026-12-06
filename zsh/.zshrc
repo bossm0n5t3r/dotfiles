@@ -152,9 +152,16 @@ alias rtw='printf "\e[8;24;80t"'
 alias k='kubectl'
 alias lg='lazygit'
 alias lzd='lazydocker'
+
+# Claude CLI
 alias cc='claude'
 alias ccc='claude --continue'
 alias ccr='claude --resume'
+
+# Codex CLI
+alias cx='codex'
+alias cxc='codex resume --last'
+alias cxr='codex resume'
 
 ###############################################
 # Functions (~/.zsh/functions/*.{zsh,sh})
