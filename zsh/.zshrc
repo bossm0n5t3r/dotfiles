@@ -163,6 +163,11 @@ alias cx='codex'
 alias cxc='codex resume --last'
 alias cxr='codex resume'
 
+# GitHub Copilot CLI
+alias cpl='copilot'
+alias cplc='copilot --continue'
+alias cplr='copilot --resume'
+
 ###############################################
 # Functions (~/.zsh/functions/*.{zsh,sh})
 ###############################################
