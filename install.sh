@@ -190,6 +190,7 @@ STOW_PACKAGES=(
     git
     claude
     opencode
+    codex
 )
 
 AVAILABLE_PACKAGES=()

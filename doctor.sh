@@ -53,6 +53,7 @@ STOW_PACKAGES=(
     zed
     vscode
     opencode
+    codex
 )
 
 CONTAINER_PATHS=(

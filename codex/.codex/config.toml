@@ -1,0 +1,7 @@
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+[tui]
+theme = "catppuccin-latte"
+copy_on_select = "always"
+status_line = ["model-with-reasoning", "current-dir", "thread-name", "approval-mode", "context-used", "five-hour-limit", "weekly-limit"]
+status_line_use_colors = true

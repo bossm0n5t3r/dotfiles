@@ -88,14 +88,14 @@ Each top-level package mirrors the path that should exist under `$HOME`.
 
 ```sh
 stow --dir=. --target="$HOME" --no-folding \
-    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode
+    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode codex
 ```
 
 To preview changes without creating links:
 
 ```sh
 stow --simulate --verbose --dir=. --target="$HOME" --no-folding \
-    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode
+    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode codex
 ```
 
 Zsh syntax highlighting uses colorblind-friendly styling.
@@ -136,6 +136,12 @@ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 
 The `claude` Stow package links only `claude/.claude/settings.json` to `~/.claude/settings.json`.
 Session history, caches, plugins, and synced skills under `~/.claude` are machine-local state and are not tracked.
+
+#### Codex
+
+The `codex` Stow package links `codex/.codex/config.toml` to `~/.codex/config.toml`.
+Run `./install.sh --package codex` to apply it, then start `codex` normally.
+The config includes model preferences and terminal UI settings.
 
 #### OpenCode
 
@@ -259,6 +265,7 @@ The script validates `MODE`, `PRUNE_VOLUMES`, and `DRY_RUN` values and exits wit
 ├── zed/                     # ~/.config/zed
 ├── vscode/                  # ~/.vscode
 ├── claude/                  # ~/.claude settings (Claude Code)
+├── codex/                   # ~/.codex/config.toml (Codex)
 ├── opencode/                # ~/.config/opencode (OpenCode V2)
 ├── Brewfile                 # Homebrew dependencies
 ├── docker-compose.yaml      # Local DB/Cache setup
