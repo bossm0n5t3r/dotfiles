@@ -88,14 +88,14 @@ Each top-level package mirrors the path that should exist under `$HOME`.
 
 ```sh
 stow --dir=. --target="$HOME" --no-folding \
-    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode codex
+    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode codex copilot
 ```
 
 To preview changes without creating links:
 
 ```sh
 stow --simulate --verbose --dir=. --target="$HOME" --no-folding \
-    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode codex
+    zsh tmux vim nvim helix ghostty alacritty zed vscode git claude opencode codex copilot
 ```
 
 Zsh syntax highlighting uses colorblind-friendly styling.
@@ -142,6 +142,21 @@ Session history, caches, plugins, and synced skills under `~/.claude` are machin
 The `codex` Stow package links `codex/.codex/config.toml` to `~/.codex/config.toml`.
 Run `./install.sh --package codex` to apply it, then start `codex` normally.
 The config includes model preferences and terminal UI settings.
+
+#### GitHub Copilot CLI
+
+The Brewfile installs the `copilot-cli` cask, and the `copilot` Stow package links
+`copilot/.copilot/settings.json` to `~/.copilot/settings.json`. It sets the model,
+effort level, terminal appearance, logging, and telemetry preferences.
+Authentication, trusted directories, and session history stay local under `~/.copilot`.
+
+```sh
+./install.sh --package copilot --dry-run
+./install.sh --package copilot
+```
+
+The installer backs up an existing settings file before linking. Edit the settings
+in the repository to update the managed preferences, then restart Copilot CLI.
 
 #### OpenCode
 
@@ -266,6 +281,7 @@ The script validates `MODE`, `PRUNE_VOLUMES`, and `DRY_RUN` values and exits wit
 ├── vscode/                  # ~/.vscode
 ├── claude/                  # ~/.claude settings (Claude Code)
 ├── codex/                   # ~/.codex/config.toml (Codex)
+├── copilot/                 # ~/.copilot/settings.json (GitHub Copilot CLI)
 ├── opencode/                # ~/.config/opencode (OpenCode V2)
 ├── Brewfile                 # Homebrew dependencies
 ├── docker-compose.yaml      # Local DB/Cache setup

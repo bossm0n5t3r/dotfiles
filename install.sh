@@ -191,6 +191,7 @@ STOW_PACKAGES=(
     claude
     opencode
     codex
+    copilot
 )
 
 AVAILABLE_PACKAGES=()
@@ -240,6 +241,7 @@ prepare_container_symlink "$HOME/.config/alacritty" alacritty
 prepare_container_symlink "$HOME/.config/zed" zed
 prepare_container_symlink "$HOME/.vscode" vscode
 prepare_container_symlink "$HOME/.config/opencode" opencode
+prepare_container_symlink "$HOME/.copilot" copilot
 
 for package in "${AVAILABLE_PACKAGES[@]}"; do
     while IFS= read -r file; do

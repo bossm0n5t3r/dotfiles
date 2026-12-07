@@ -54,6 +54,7 @@ STOW_PACKAGES=(
     vscode
     opencode
     codex
+    copilot
 )
 
 CONTAINER_PATHS=(
@@ -66,6 +67,7 @@ CONTAINER_PATHS=(
     "$HOME/.config/zed"
     "$HOME/.vscode"
     "$HOME/.config/opencode"
+    "$HOME/.copilot"
 )
 
 AVAILABLE_PACKAGES=()

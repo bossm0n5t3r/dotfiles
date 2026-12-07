@@ -1,0 +1,18 @@
+{
+  "effortLevel": "medium",
+  "logLevel": "none",
+  "model": "mai-code-2",
+  "telemetry": {
+    "capture": {
+      "identity": false,
+      "policyDetail": false,
+      "prompts": false,
+      "responses": false,
+      "toolArguments": false,
+      "toolOutput": false
+    },
+    "captureContent": false
+  },
+  "theme": "colorblind",
+  "transparentBackground": true
+}
