@@ -1,8 +1,8 @@
 tap "can1357/tap"
 tap "homebrew/cask"
 tap "homebrew/core"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
+# Simple, modern, secure file encryption
+brew "age"
 # Container runtimes on MacOS (and Linux) with minimal setup
 brew "colima", restart_service: :changed
 # Pack, ship and run any application as a lightweight container
@@ -45,6 +45,8 @@ brew "htop"
 brew "httpie"
 # Configurable static site generator
 brew "hugo"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@78"
 # JQ clone focussed on correctness, speed, and simplicity
 brew "jaq"
 # Environment diagnostics for Kotlin Multiplatform Mobile app development
@@ -59,6 +61,8 @@ brew "kubernetes-cli"
 brew "kustomize"
 # Lazier way to manage everything docker
 brew "lazydocker"
+# Simple terminal UI for git commands
+brew "lazygit"
 # Run a Kubernetes cluster locally
 brew "minikube"
 # Simple tool to make locally trusted development certificates
@@ -91,6 +95,8 @@ brew "rustup"
 brew "shellcheck"
 # Autoformat shell script source code
 brew "shfmt"
+# SQL linter and auto-formatter for Humans
+brew "sqlfluff"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
 # Terminal multiplexer
@@ -119,18 +125,23 @@ brew "can1357/tap/omp", trusted: true
 cask "anki"
 # Application uninstaller
 cask "appcleaner"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Open source IDE for exploring and testing APIs
 cask "bruno"
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
+# Brings the power of Copilot coding agent directly to your terminal
+cask "copilot-cli"
 # Voice and text chat software
 cask "discord"
 # Online diagram software
 cask "drawio"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Web browser
 cask "firefox"
+# Monospaced programming font for Hangul and Latin
 cask "font-d2coding"
 # Git client
 cask "fork@dev"
@@ -158,6 +169,8 @@ cask "multipass"
 cask "notion"
 # Verify system files structure, run miscellaneous maintenance and more
 cask "onyx"
+# Local-first alternative to Logitech Options+ for HID++ devices
+cask "openlogi"
 # VPN client focusing on security
 cask "protonvpn"
 # Move and resize windows using keyboard shortcuts or snap areas
@@ -172,8 +185,6 @@ cask "spotify"
 cask "tailscale-app"
 # Messaging app with a focus on speed and security
 cask "telegram"
-# System tray app for automatic time tracking
-cask "wakatime"
 # Multiplayer code editor
 cask "zed"
 vscode "animus-coop.vscode-elixir-mix-formatter"
@@ -246,5 +257,6 @@ vscode "yzhang.markdown-all-in-one"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"
 cargo "rustlings"
+cargo "zc"
 uv "acw"
 uv "trafilatura"
