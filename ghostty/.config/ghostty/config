@@ -1,7 +1,7 @@
 # ----------------------------
 # Theme
 # ----------------------------
-theme = iced-americano
+theme = Catppuccin Mocha
 
 # ----------------------------
 # Font

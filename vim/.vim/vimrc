@@ -36,7 +36,7 @@ Plug 'terryma/vim-multiple-cursors'
 Plug 'honza/vim-snippets'
 
 " Colors
-Plug 'nanotech/jellybeans.vim'
+Plug 'catppuccin/vim', { 'as': 'catppuccin', 'branch': 'main' }
 
 call plug#end()
 endif
@@ -127,17 +127,9 @@ let g:multi_cursor_quit_key            = '<Esc>'
 
 " -------------------------------------------------------------------------
 
-" Jellybeans
+" Catppuccin
 
-let g:jellybeans_overrides = {
-\    'Todo': { 'guifg': '303030', 'guibg': 'f0f000',
-\              'ctermfg': 'Black', 'ctermbg': 'Yellow',
-\              'attr': 'bold' },
-\    'Comment': { 'guifg': 'cccccc' },
-\    'background': { 'guibg': '000000' },
-\}
-
-colorscheme jellybeans
+colorscheme catppuccin_mocha
 
 " =========================================================================
 " BASIC SETTINGS

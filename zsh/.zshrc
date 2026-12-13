@@ -64,7 +64,7 @@ typeset -A ZSH_SYNTAX_PALETTE=(
 )
 
 # Select a palette or none to keep plugin defaults.
-ZSH_SYNTAX_THEME=iced-americano
+ZSH_SYNTAX_THEME=none
 
 if [[ $ZSH_SYNTAX_THEME != none ]]; then
     # Use color and text attributes instead of red/green alone.

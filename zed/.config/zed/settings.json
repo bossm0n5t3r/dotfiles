@@ -116,11 +116,11 @@
   "buffer_font_size": 17,
   "show_whitespaces": "boundary",
   "theme": {
-    "mode": "system",
+    "mode": "dark",
     "light": "Catppuccin Latte",
-    "dark": "Catppuccin Latte"
+    "dark": "Catppuccin Mocha"
   },
-  "icon_theme": "Catppuccin Latte",
+  "icon_theme": "Catppuccin Mocha",
   "terminal": {
     "font_family": "D2Coding"
   }
