@@ -45,8 +45,6 @@ brew "htop"
 brew "httpie"
 # Configurable static site generator
 brew "hugo"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
 # JQ clone focussed on correctness, speed, and simplicity
 brew "jaq"
 # Environment diagnostics for Kotlin Multiplatform Mobile app development
