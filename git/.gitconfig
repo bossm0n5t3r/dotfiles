@@ -5,3 +5,5 @@
 	rebase = false
 [core]
 	autocrlf = input
+[init]
+	defaultObjectFormat = sha256
