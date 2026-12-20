@@ -1,4 +1,3 @@
-tap "can1357/tap"
 tap "homebrew/cask"
 tap "homebrew/core"
 # Simple, modern, secure file encryption
@@ -117,8 +116,6 @@ brew "zig"
 brew "zimfw"
 # Fish shell like syntax highlighting for zsh
 brew "zsh-syntax-highlighting"
-# Coding agent with the IDE wired in
-brew "can1357/tap/omp", trusted: true
 # Memory training application
 cask "anki"
 # Application uninstaller
