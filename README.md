@@ -201,7 +201,6 @@ The `zsh/.zsh/functions/` directory contains several utility functions:
   - `oapp [AppName]`: Opens a macOS application.
   - `qapp [AppName]`: Kills a macOS application.
   - `reset-launchpad`: Resets and restarts the macOS Launchpad.
-  - `sdk-upgrade-all`: Updates SDKMAN and its installed candidates.
 
 ## Python Version Management
 
