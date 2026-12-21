@@ -43,4 +43,14 @@ export default function (pi: ExtensionAPI) {
       ctx.ui.notify(`Hello ${args || "world"}!`, "info");
     },
   });
+
+  // Register exit and quit commands
+  for (const name of ["exit", "quit"]) {
+    pi.registerCommand(name, {
+      description: "Exit Pi gracefully",
+      handler: async (_args, ctx) => {
+        ctx.shutdown();
+      },
+    });
+  }
 }
