@@ -1,7 +1,8 @@
 {
-  "defaultModel": "gpt-5.5",
-  "defaultProvider": "openai-codex",
-  "lastChangelogVersion": "0.79.1",
+  "defaultModel": "deepseek-v4.1-flash",
+  "defaultProvider": "opencode-go",
+  "lastChangelogVersion": "1.10.0",
   "packages": [],
-  "defaultThinkingLevel": "medium"
+  "defaultThinkingLevel": "medium",
+  "theme": "system"
 }
