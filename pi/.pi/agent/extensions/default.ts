@@ -44,13 +44,11 @@ export default function (pi: ExtensionAPI) {
     },
   });
 
-  // Register exit and quit commands
-  for (const name of ["exit", "quit"]) {
-    pi.registerCommand(name, {
-      description: "Exit Pi gracefully",
-      handler: async (_args, ctx) => {
-        ctx.shutdown();
-      },
-    });
-  }
+  // Register exit command
+  pi.registerCommand("exit", {
+    description: "Exit Pi gracefully",
+    handler: async (_args, ctx) => {
+      ctx.shutdown();
+    },
+  });
 }
