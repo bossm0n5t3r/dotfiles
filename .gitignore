@@ -3,6 +3,7 @@
 pi/.pi/agent/sessions/
 pi/.pi/agent/auth.json
 pi/.pi/agent/trust.json
+pi/.pi/agent/models-store.json
 
 # OMP: ignore local state and keep only portable config
 omp/.omp/*
