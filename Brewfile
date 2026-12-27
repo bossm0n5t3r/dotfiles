@@ -154,8 +154,6 @@ cask "jetbrains-toolbox"
 cask "keepingyouawake"
 # File archiver
 cask "keka"
-# Official Kotlin Language Server
-cask "kotlin-lsp"
 # Privacy-first, open-source platform for knowledge sharing and management
 cask "logseq-og"
 # Orchestrates virtual Ubuntu instances
