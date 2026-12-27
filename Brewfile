@@ -168,6 +168,8 @@ cask "onyx"
 cask "openlogi"
 # VPN client focusing on security
 cask "protonvpn"
+# Open-source application manager and system cleaner
+cask "puremac"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
 # GUI for streamlined Redis application development
