@@ -7,42 +7,16 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "cli_default_open_behavior": "new_window",
+  "restore_on_startup": "empty_tab",
   "title_bar": {
     "show_branch_status_icon": true,
   },
-  "cli_default_open_behavior": "new_window",
-  "project_panel": {
-    "dock": "left",
-  },
-  "outline_panel": {
-    "dock": "left",
-  },
-  "collaboration_panel": {
-    "dock": "left",
-  },
   "git_panel": {
     "fallback_branch_name": "master",
-    "dock": "left",
     "tree_view": true,
   },
-  "agent_servers": {
-    "codex-acp": {
-      "type": "registry",
-    },
-  },
-  "agent": {
-    "dock": "right",
-    "default_model": {
-      "provider": "openai",
-      "model": "gpt-5.3-codex",
-      "enable_thinking": true,
-    },
-    "commit_message_model": {
-      "provider": "openai",
-      "model": "gpt-5.3-codex",
-    },
-  },
-  "disable_ai": false,
+  "disable_ai": true,
   "lsp": {
     "rust-analyzer": {
       "initialization_options": {
@@ -71,29 +45,8 @@
         },
       },
     },
-    "TypeScript": {
-      "formatter": "prettier",
-      "format_on_save": "on",
-    },
-    "TSX": {
-      "formatter": "prettier",
-      "format_on_save": "on",
-    },
-    "JavaScript": {
-      "formatter": "prettier",
-      "format_on_save": "on",
-    },
-    "HTML": {
-      "formatter": "prettier",
-      "format_on_save": "on",
-    },
-    "CSS": {
-      "formatter": "prettier",
-      "format_on_save": "on",
-    },
     "Rust": {
       "formatter": "language_server",
-      "format_on_save": "on",
       "inlay_hints": {
         "enabled": true,
         "show_type_hints": true,
@@ -102,9 +55,7 @@
       },
     },
   },
-  "prettier": {
-    "allowed": true,
-  },
+  "format_on_save": "on",
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
@@ -116,7 +67,6 @@
   "buffer_font_size": 17,
   "show_whitespaces": "boundary",
   "theme": {
-    "mode": "dark",
     "light": "Catppuccin Latte",
     "dark": "Catppuccin Mocha",
   },
