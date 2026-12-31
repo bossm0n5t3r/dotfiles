@@ -1,7 +1,7 @@
 # ----------------------------
 # Theme
 # ----------------------------
-theme = Catppuccin Mocha
+theme = dark:Catppuccin Frappe,light:Catppuccin Latte
 
 # ----------------------------
 # Font
